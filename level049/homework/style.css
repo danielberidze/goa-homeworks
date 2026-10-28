@@ -1,0 +1,9 @@
+div{height: 100px;width: 100px;background-color: aqua;
+  border: black solid;
+  transition-property: transform background-color;
+  transition-duration: 7s;
+  transition-delay: 1s;
+transition-timing-function:ease 
+}
+body{display: flex;justify-content: center;}
+div:hover{transform:rotate(360deg);background-color: rgb(85, 255, 0);}

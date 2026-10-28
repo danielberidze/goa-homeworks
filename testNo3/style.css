@@ -1,0 +1,15 @@
+div{background-image: url(https://tse2.mm.bing.net/th/id/OIP.Wkwbysj3vxnMNkYrM4QbFwHaE7?r=0&pid=Api&h=220&P=0);
+background-repeat: no-repeat;
+background-size: contain;
+background-size: cover;
+height: 400px;
+width: 700px;}
+h1{color: red;}
+p{color: red;}
+div{display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+align-items: center;
+justify-content: start;}
+body{display: flex;
+justify-content: center;}

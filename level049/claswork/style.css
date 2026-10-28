@@ -1,0 +1,14 @@
+#first{background-color: red;
+height: 50px;width: 50px; 
+transition-property:transform,border-radius,background-color;
+transition-duration: 4s;}
+#first:hover{
+transform: rotate(720deg);
+border-radius: 50%;
+background-color: aqua;
+}
+body{display: flex; justify-content: center;align-items:center;
+height: 400px;}
+#first:active{
+    transform: scale(2)
+}
