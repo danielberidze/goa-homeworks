@@ -1,0 +1,53 @@
+#full{display: flex;
+flex-direction: column;
+align-items: center;
+width: 350px;
+height: 550px;
+border-radius: 10px;
+gap: 5px;
+background-color: #1f1f1f;
+box-sizing: border-box;
+}
+button{width:240px;
+height: 40px;
+border-radius: 5px;
+border: none;
+}
+img{border-radius: 50%;
+width:100px
+}
+@font-face {
+    font-family: "Inter";
+    src: url("assets/fonts/Inter-VariableFont_slnt,wght.ttf");
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #141414;
+    display: flex;
+    justify-content: center;
+    height: 90pc;
+}
+#one{
+    color: #bee043
+}
+p,h1{color: white;}
+button{background-color:#333333 ;
+color: white;
+display: inline;
+}
+button:active{
+    background-color:#bee043;
+    color:black;
+    cursor: pointer;
+}
+button:hover{
+    cursor: pointer;
+}
+@media(max-width:426px) and (min-width:320px){
+    #full{
+        width:310px;
+    }
+    p,h1{width: 1px;}
+    button{width: 120px;height: 20px;}
+}

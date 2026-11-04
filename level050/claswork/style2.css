@@ -1,0 +1,19 @@
+#first{border: black solid;width: 200px;height: 20px;background-color: blue;
+animation-name: first;
+transition-property: transform;
+transition-duration: 10s;}
+
+#second{background-color: rgb(255, 254, 254) ; width:200px ;height: 25px;}
+
+body{display: flex;justify-content: center;}
+body{
+    #first{
+        display: flex;order: 1;
+    }
+
+}
+@keyframes second{
+    0%{
+        transform: translate(200px);
+    }
+}
