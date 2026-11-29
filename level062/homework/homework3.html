@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather</title>
+</head>
+<body>
+
+<script>
+  function isValidWeather(weather) {
+    const validWeathers = ["sunny", "rainy", "snowy", "cloudy"];
+    return validWeathers.includes(weather);
+  }
+
+  const getWeatherMessage = function (weather) {
+    if (!isValidWeather(weather)) {
+      return "Invalid weather";
+    }
+
+    switch (weather) {
+      case "sunny":
+        return "It's sunny! Don't forget your sunglasses.";
+      case "rainy":
+        return "It's rainy! Take an umbrella.";
+      case "snowy":
+        return "It's snowy! Dress warmly.";
+      case "cloudy":
+        return "It's cloudy! Maybe bring a light jacket.";
+    }
+  };
+
+
+  console.log(getWeatherMessage("sunny"));
+  console.log(getWeatherMessage("rainy"));
+  console.log(getWeatherMessage("snowy"));
+  console.log(getWeatherMessage("cloudy"));
+  console.log(getWeatherMessage("windy"));
+</script>
+
+</body>
+</html>
