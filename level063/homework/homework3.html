@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const masive = [10, 25, 3, 48, 17, 62, 9];
+
+        const input = prompt('შეიყვანე ინდექსი (0-დან ' + (masive.length - 1) + '-მდე)');
+        const index = parseInt(input);
+
+        if (input === null || isNaN(index)) {
+            alert('გთხოვ, შეიყვანე სწორი მთელი რიცხვი');
+        } else if (index >= 0 && index < masive.length) {
+            alert('ინდექსზე ' + index + ' მდგომი ელემენტია: ' + masive[index]);
+        } else {
+            alert('ასეთი ინდექსი მასივში არ არსებობს');
+        }
+    </script>
+</body>
+</html>
